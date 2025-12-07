@@ -1,0 +1,30 @@
+{
+  "name": "movies-nosql-project",
+  "version": "1.0.0",
+  "description": "Proyecto 5: NoSQL (MongoDB) - API de películas con Express y Mongoose",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seeds/movies.seed.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "nosql",
+    "movies"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "mongoose": "*",
+    "morgan": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  }
+}
